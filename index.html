@@ -305,10 +305,17 @@
     .panel{padding:16px}
     .hero p{font-size:13.5px}
   }
+  @media (max-width:560px){
+    /* 좁은 화면에서는 메뉴를 아래 줄로 내려 4개가 모두 보이게 */
+    .bar-in{flex-wrap:wrap;gap:0}
+    .brand{padding:2px 0}
+    .nav{margin-left:0;width:100%;justify-content:space-between;overflow:visible;padding:0 0 2px}
+    .nav a{padding:7px 9px;font-size:12.5px}
+  }
   @media (max-width:400px){
     .brand b{font-size:14px}
     .nav{gap:2px}
-    .nav a{padding:7px 8px;font-size:12px}
+    .nav a{padding:7px 6px;font-size:12px}
   }
   @media (prefers-reduced-motion:reduce){
     *{animation:none!important;transition:none!important}
